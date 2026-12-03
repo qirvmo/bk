@@ -32,10 +32,10 @@ nav:
       submenu:
         - label: 代码仓库
           icon: code
-          url: https://github.com/Candinya/Kratos-Rebirth
+          url: https://vrchat.pw
         - label: 项目文档
           icon: book
-          url: https://wiki.krt.moe
+          url: https://blog.suqx.cn
     - label: 链接列表
       icon: link
       url: /linklist-example/
@@ -45,18 +45,18 @@ nav:
 footer:
   links:
     - icon: github
-      link: https://github.com/kratos-rebirth
+      link: https://suqx.cn
     - icon: rss
       link: /atom.xml
   components:
     uptime:
-      since: "2018/05/06 17:03:12"
+      since: "2026/12/01 17:03:12"
       text: "本站已在风雨中飘摇"
     author:
-      homepage: "https://github.com/Candinya/Kratos-Rebirth/graphs/contributors"
+      homepage: ""
     additional: # 托管信息等
       - - 由 <a href="https://hexo.io" target="_blank" rel="nofollow">Hexo</a> 强力驱动
-        - 在 <a href="https://github.io" target="_blank">Github Pages</a> 暖心托管
+        - 在 <a href="" target="_blank">suqixin</a> 运营
 
 # 代码高亮
 # syntax_highlighter:
